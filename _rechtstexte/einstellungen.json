@@ -1,1 +1,11 @@
-{"weglassen": [], "eigene": []}
+{
+ "weglassen": [],
+ "eigene": [
+  {
+   "seite": "datenschutz",
+   "titel": "Download Center",
+   "kapitel": "6. Plugins und Tools",
+   "text": "In unserem Download Center stellen wir Nachweise und Bescheinigungen bereit. Für den Zugang geben Sie Ihren Namen, Ihre Firma und Ihre E-Mail-Adresse an. Wir speichern diese Angaben zusammen mit dem Zeitpunkt der Anmeldung und halten fest, welche Unterlagen Sie wann abrufen.\n\nWir möchten nachvollziehen können, wer unsere Unterlagen erhält, und sie vor Missbrauch schützen. Darin liegt unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO). Geht es um einen Vertrag oder ein Angebot, ist Rechtsgrundlage auch Art. 6 Abs. 1 lit. b DSGVO. Aus Gründen, die sich aus Ihrer besonderen Situation ergeben, können Sie der Verarbeitung widersprechen. Sie erhalten die Unterlagen auf Anfrage auch per E-Mail.\n\nDamit Sie angemeldet bleiben, setzen wir ein technisch notwendiges Cookie. Es gilt sieben Tage oder bis Sie sich abmelden (§ 25 Abs. 2 Nr. 2 TDDDG). Gegen massenhafte Anfragen speichern wir Ihre IP-Adresse in verschlüsselter Form (als Prüfwert). Dieser Wert wird nach spätestens zwei Tagen gelöscht.\n\nIhre Angaben und die Liste Ihrer Abrufe löschen wir automatisch nach 180 Tagen.\n\nDas Download Center läuft bei der Cloudflare Inc., 101 Townsend Street, San Francisco, CA 94107, USA, die die Daten in unserem Auftrag verarbeitet. Die Datenbank liegt in der Europäischen Union. Beim Aufruf können technische Daten wie die IP-Adresse auch in die USA übertragen werden. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert und verwendet zusätzlich die Standardvertragsklauseln der EU-Kommission. Ob ein Mensch das Formular ausfüllt, prüft Cloudflare Turnstile, siehe den Abschnitt dazu."
+  }
+ ]
+}
