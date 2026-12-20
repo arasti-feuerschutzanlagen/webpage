@@ -1,0 +1,38 @@
+name: Rechtstexte
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+  push:
+    paths: ["home/**", "_rechtstexte/**", ".github/workflows/rechtstexte.yml"]
+permissions:
+  contents: write
+  pages: write
+concurrency: rechtstexte
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SCHLUESSEL_DA: ${{ secrets.ERECHT24_API_KEY != '' && 'ja' || 'nein' }}
+      ASTRO_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - if: env.SCHLUESSEL_DA == 'ja'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - if: env.SCHLUESSEL_DA == 'ja'
+        run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: _rechtstexte/abruf
+      - if: env.SCHLUESSEL_DA == 'ja'
+        run: npm run build
+        working-directory: _rechtstexte/abruf
+        env:
+          ERECHT24_API_KEY: ${{ secrets.ERECHT24_API_KEY }}
+      - id: lauf
+        run: python3 _rechtstexte/auto.py
+      - if: steps.lauf.outputs.neu == 'ja'
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}
